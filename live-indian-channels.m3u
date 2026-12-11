@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/35/Aaj_Tak_logo.png",Aaj Tak
+https://www.youtube.com/@aajtak/live
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1a/ABP_News_logo.svg",ABP News
+https://www.youtube.com/@abpnews/live
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9b/India_TV_logo.png",India TV
+https://www.youtube.com/@indiatvlive/live
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c6/Republic_TV_logo.png",Republic Bharat
+https://www.youtube.com/@RepublicBharat/live
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/79/Zee_News_logo.svg",Zee News
+https://www.youtube.com/@zeenews/live
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7f/DD_News_logo.svg",DD News
+https://www.youtube.com/@DDNews/live
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d0/SonyLIV_logo.png",Sony LIV - Live TV
+https://www.sonyliv.com/live
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/SET_India_logo.png",Sony Entertainment Television
+https://www.sonyliv.com/channels/sony-entertainment-television-1000009248
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/10/SAB_TV_logo.svg",Sony SAB
+https://www.sonyliv.com/channels/sony-sab-1000009248
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/Sony_Max_logo.svg",Sony MAX
+https://www.sonyliv.com/channels/sony-max-1000009248
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/78/JioHotstar_logo.svg",JioHotstar - Live TV
+https://www.hotstar.com/in/channels
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a1/Star_Plus_logo.svg",StarPlus
+https://www.hotstar.com/in/channels/starplus
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e1/Star_Bharat_logo.svg",Star Bharat
+https://www.hotstar.com/in/channels/star-bharat
